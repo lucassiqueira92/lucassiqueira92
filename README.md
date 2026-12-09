@@ -13,8 +13,7 @@
 
 ### 🤖 IA que uso para programar
 <p>
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"> <img src="https://img.shields.io/badge/Muse_D97757?style=for-the-badge&logo=claude&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"> <img src="https://img.shields.io/badge/Claude-FF6B2C?style=for-the-badge&logo=anthropic&logoColor=white">
 
 ### 📫 Como me encontrar
 <p>
