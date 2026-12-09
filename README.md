@@ -19,8 +19,8 @@
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 
 ### 📊 Minhas estatísticas
-<img src="https://github-readme-stats.vercel.app/api?username=lucassiqueira92&show_icons=true&theme=dark&locale=pt-br">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucassiqueira92&layout=compact&theme=dark&locale=pt-br">
+<img src="https://github-readme-stats.vercel.app/api?username=lucassiqueira92&show_icons=true&theme=tokyonight">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucassiqueira92&layout=compact&theme=tokyonight">
 
 ### 📫 Como me encontrar
 <a href="https://linkedin.com/in/lucas-siqueira-38758b170"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
