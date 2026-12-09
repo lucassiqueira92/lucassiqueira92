@@ -1,14 +1,17 @@
 # Olá, eu sou o Lucas Siqueira 👋
 
 ### 🚀 Sobre mim
-- ☕ Estudante de Tecnologia focado em **Java**
-- 💼 Experiência na sistema **RM TOTVS** como usuário
-- 🎯 Em busca de oportunidade como **Estagiário / Dev Java Jr em SP**
+- ☕ Estudante de Tecnologia focado em Java
+- 💼 Experiência no sistema RM TOTVS como usuário
+- 🎯 Em busca de oportunidade como Estagiário / Dev Java Jr em SP
 - 📍 São Paulo - Brasil
 
 ### 🛠️ Tecnologias
 [Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 [Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+[PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+[Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+[AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 [MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 [Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 [HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
